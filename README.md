@@ -59,14 +59,13 @@ Second author. The paper's author contributions credit me with data curation, me
 ```
 .
 ├── README.md
-├── data/
-│   ├── adme_filtered_30.csv        # the 30 FDPs after ADMET and structural screening
-│   └── toxicity_filtered_12.csv    # the 12 compounds after toxicity screening
+├── ADMET_30passed.csv        # the 30 FDPs after ADMET and structural screening
+│── Toxicity_12passed.csv    # the 12 compounds after toxicity screening
 ├── Docking_results_.csv         # binding energies per compound and target
-└── Docking Figures.pdf                        # interaction diagrams and network plots
+└── Docking Figures.pdf          # interaction diagrams 
 ```
 
-Adjust this to match what you actually upload.
+
 
 ## Limitations
 
