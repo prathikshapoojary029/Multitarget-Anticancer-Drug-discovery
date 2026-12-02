@@ -77,7 +77,4 @@ Second author. The paper's author contributions credit me with data curation, me
 
 The paper is open access. Check the article page for its licence terms, and cite the paper above if you use this material.
 
-## Contact
 
-Prathiksha H | B.Tech Biotechnology, NMAM Institute of Technology, Nitte
-[Email] | [LinkedIn URL]
